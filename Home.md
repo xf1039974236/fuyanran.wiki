@@ -5,16 +5,16 @@
 * })
 
 **局部注册**
-var ComponentA = { /* ... */ }
-var ComponentB = { /* ... */ }
-var ComponentC = { /* ... */ }
-***
-new Vue({
-  el: '#app',
-  components: {
-    'component-a': ComponentA,
-    'component-b': ComponentB
-  }
-})
-***
+* var ComponentA = { /* ... */ }
+* var ComponentB = { /* ... */ }
+* var ComponentC = { /* ... */ }
+
+* new Vue({
+*   el: '#app',
+*   components: {
+*     'component-a': ComponentA,
+*     'component-b': ComponentB
+*   }
+* })
+
 
