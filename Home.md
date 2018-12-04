@@ -1,1 +1,1 @@
-Welcome to the fuyanran wiki!
+# Vue组件的多种写法
